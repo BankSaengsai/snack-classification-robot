@@ -1,0 +1,4 @@
+Experiment,Freeze,lr0,Test_Acc,Time_min
+A1 Frozen,9,0.001,97.50%,41.0
+A2 Partial,3,0.0005,98.44%,37.6
+A3 Full+Aug,0,0.0001,99.06%,37.3

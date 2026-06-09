@@ -1,0 +1,5 @@
+Features,Accuracy
+DINOv2+Colour+OCR (794),97.08%
+DINOv2 only (768),96.10%
+DINOv2 + Colour (771),94.48%
+Colour only (3),56.82%

@@ -1,0 +1,19 @@
+{
+  "model": "YOLOv8s-cls",
+  "strategy": "B",
+  "freeze": 0,
+  "lr0": 1e-05,
+  "epochs": 30,
+  "time_min": 0.37505747079849244,
+  "class_names": [
+    "Doritos_CheeseSupreme",
+    "RedRock_SweetChilli",
+    "Smiths_Chicken"
+  ],
+  "test_acc": 1.0,
+  "per_cls_acc": {
+    "Doritos_CheeseSupreme": 1.0,
+    "RedRock_SweetChilli": 1.0,
+    "Smiths_Chicken": 1.0
+  }
+}

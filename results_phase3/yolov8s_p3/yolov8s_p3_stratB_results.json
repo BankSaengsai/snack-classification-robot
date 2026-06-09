@@ -1,0 +1,1 @@
+{"strategy": "B", "freeze": 0, "lr0": 1e-05, "robot_acc": 1.0, "studio_acc": 0.9837662337662337, "time_min": 8.789460337162017, "per_class": {"Doritos_CheeseSupreme": {"correct": 5, "total": 5}, "RedRock_SweetChilli": {"correct": 5, "total": 5}, "Smiths_Chicken": {"correct": 5, "total": 5}}, "p2_studio_acc": 0.9906}

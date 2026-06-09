@@ -1,0 +1,36 @@
+{
+  "class_names": [
+    "Doritos_CheeseSupreme",
+    "RedRock_SweetChilli",
+    "Smiths_Chicken"
+  ],
+  "num_classes": 3,
+  "index_map": {
+    "0": "Doritos_CheeseSupreme",
+    "1": "RedRock_SweetChilli",
+    "2": "Smiths_Chicken"
+  },
+  "models": {
+    "effnet": {
+      "file": "effnet_b0_3cls_stratB_best.pth",
+      "drive_path": "/content/drive/MyDrive/COMP8430_MajorProject/Phase3/models/effnet/effnet_b0_3cls_stratB_best.pth",
+      "test_acc": 0.84,
+      "per_cls_acc": {
+        "Doritos_CheeseSupreme": 0.8889,
+        "RedRock_SweetChilli": 0.75,
+        "Smiths_Chicken": 0.875
+      }
+    },
+    "yolo": {
+      "file": "yolov8s_3cls_stratB_best.pt",
+      "drive_path": "/content/drive/MyDrive/COMP8430_MajorProject/Phase3/models/yolo/yolov8s_3cls_stratB_best.pt",
+      "test_acc": 1.0,
+      "per_cls_acc": {
+        "Doritos_CheeseSupreme": 1.0,
+        "RedRock_SweetChilli": 1.0,
+        "Smiths_Chicken": 1.0
+      }
+    }
+  },
+  "recommended": "YOLOv8s-cls"
+}

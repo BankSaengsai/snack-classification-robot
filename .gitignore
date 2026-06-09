@@ -1,0 +1,8 @@
+dataset/
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.onnx
+.ipynb_checkpoints/
+.DS_Store
